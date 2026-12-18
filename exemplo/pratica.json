@@ -1,0 +1,12 @@
+{
+  "level": "intermediate",
+  "sessions_per_week": 3,
+  "minutes_per_session": 25,
+  "focus_cuts": [
+    "julienne",
+    "brunoise",
+    "chiffonade"
+  ],
+  "steel": "japanese",
+  "condition": "dull"
+}
